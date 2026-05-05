@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScaleUp - AI-Powered Business Platform</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #1e40af;
+            --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --success: #10b981;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.7; }
+        
+        header { 
+            background: rgba(15,23,42,0.95); 
+            backdrop-filter: blur(20px); 
+            position: fixed; 
+            width: 100%; 
+            top: 0; 
+            z-index: 1000; 
+            padding: 1rem 0; 
+        }
+        nav { max-width: 1200px; margin: 0 auto; padding: 0 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { color: white; font-size: 1.8rem; font-weight: 800; }
+        
+        .hero { 
+            background: var(--gradient); 
+            min-height: 100vh; 
+            display: flex; 
+            align-items: center; 
+            position: relative; 
+        }
+        .hero-content { max-width: 1200px; margin: 0 auto; padding: 0 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .hero-text h1 { font-size: 4rem; font-weight: 800; color: white; margin-bottom: 1.5rem; }
+        .hero-text p { font-size: 1.3rem; color: rgba(255,255,255,0.9); margin-bottom: 2.5rem; }
+        .features-list { list-style: none; margin-bottom: 2rem; }
+        .features-list li { color: rgba(255,255,255,0.9); margin-bottom: 0.5rem; padding-left: 2rem; position: relative; }
+        .features-list li::before { content: '✓'; position: absolute; left: 0; color: var(--success); font-weight: bold; }
+        
+        .pricing { padding: 8rem 0; background: #f8fafc; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        h2 { text-align: center; font-size: 3.5rem; font-weight: 800; margin-bottom: 1rem; color: var(--primary); }
+        .subtitle { text-align: center; font-size: 1.3rem; color: #64748b; margin-bottom: 5rem; }
+        .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; }
+        .pricing-card { 
+            background: white; 
+            padding: 3rem 2rem; 
+            border-radius: 20px; 
+            text-align: center; 
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1); 
+            transition: all 0.3s; 
+            border: 2px solid transparent; 
+        }
+        .pricing-card.featured { border-color: var(--secondary); transform: scale(1.05); }
+        .pricing-card:hover { transform: translateY(-10px); }
+        .price { font-size: 4rem; font-weight: 800; color: var(--primary); margin-bottom: 1rem; }
+        .price span { font-size: 1.5rem; font-weight: 400; }
+        
+        .cta-section { background: var(--primary); color: white; text-align: center; padding: 6rem 0; }
+        
+        footer { background: #111827; color: white; padding: 3rem 0; text-align: center; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">ScaleUp</div>
+            <div>Product → Features → Pricing → Demo</div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Scale Your Business 10x Faster</h1>
+                <p>AI-powered platform that automates operations, predicts trends, and drives growth for 10,000+ teams worldwide.</p>
+                <ul class="features-list">
+                    <li>AI-driven insights & automation</li>
+                    <li>99.9% uptime guarantee</li>
+                    <li>Enterprise-grade security</li>
+                    <li>24/7 expert support</li>
+                </ul>
+                <a href="#" style="background: var(--success); color: white; padding: 1.2rem 3rem; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 1.1rem;">Start Free Trial</a>
+            </div>
+            <div style="background: rgba(255,255,255,0.1); height: 500px; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 6rem;">
+                <i class="fas fa-chart-line"></i>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing">
+        <div class="container">
+            <h2>Simple, Transparent Pricing</h2>
+            <p class="subtitle">No hidden fees. Cancel anytime. 30-day money back guarantee.</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price">$29<span>/mo</span></div>
+                    <p>Perfect for small teams getting started</p>
+                    <ul style="list-style: none; text-align: left; margin: 2rem 0;">
+                        <li>✓ Basic analytics</li>
+                        <li>✓ 5 AI agents</li>
+                        <li>✓ Email support</li>
+                    </ul>
+                    <a href="#" class="btn" style="background: var(--gradient); color: white; padding: 1rem 2rem; border-radius: 10px; text-decoration: none;">Get Started</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div style="background: var(--secondary); color: white; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; font-weight: 600; display: inline-block; margin-bottom: 1rem;">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price">$99<span>/mo</span></div>
+                    <p>Best for growing businesses</p>
+                    <ul style="list-style: none; text-align: left; margin: 2rem 0;">
+                        <li>✓ Advanced analytics</li>
+                        <li>✓ 50 AI agents</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Custom integrations</li>
+                    </ul>
+                    <a href="#" class="btn" style="background: var(--gradient); color: white; padding: 1rem 2rem; border-radius: 10px; text-decoration: none;">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">$299<span>/mo</span></div>
+                    <p>Custom solutions for large teams</p>
+                    <ul style="list-style: none; text-align: left; margin: 2rem 0;">
+                        <li>✓ Everything in Pro</li>
+                        <li>✓ Unlimited agents</li>
+                        <li>✓ Dedicated manager</li>
+                        <li>✓ Custom development</li>
+                    </ul>
+                    <a href="#" class="btn" style="background: var(--gradient); color: white; padding: 1rem 2rem; border-radius: 10px; text-decoration: none;">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2 style="font-size: 3.5rem; margin-bottom: 1.5rem;">Ready to transform your business?</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 2.5rem;">Join 10,000+ teams already scaling with ScaleUp</p>
+            <a href="#" style="background: var(--success); color: white; padding: 1.5rem 4rem; border-radius: 50px; text-decoration: none; font-weight: 800; font-size: 1.2rem;">Start 14-Day Free Trial</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 ScaleUp. Built for the future of business.</p>
+        </div>
+    </footer>
+</body>
+</html>
